@@ -117,11 +117,8 @@ I'm a software engineer specializing in **mobile, web and game development**, fo
 
 ## 🔥 Contribution Activity
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lamia-xeon&theme=tokyo-night&hide_border=true&area=true" alt="Lamia's GitHub contribution graph" />
-</div>
+<img width="100%" src="./activity-graph.svg" alt="Lamia's GitHub contributions over the last 12 months" />
 
----
 
 <div align="center">
 
